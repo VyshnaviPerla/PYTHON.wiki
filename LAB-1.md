@@ -70,13 +70,23 @@ function.
 
 ## 2.PRINTING OF SENTENCE WITH FUNCTIONS:
 
+- split() and join() functions are used for the reversal
+- pool() and sort() functions are used for largest word
+- length of the split() is divided by 2 and those words are chosen as middle words
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(12).png?raw=true)
 
 ## 3.TRIPLET WITH SUM TO ZERO:
 
+- The array of digits are 5,4,9,8,-6,-1,-7,-2.
+- Using these the different triplet combinaations are given such that the sum of triplets is zero.
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(10).png?raw=true)
 
 ## 4.LISTS:
+
+- Two different courses student lists are given.
+- Comparison is done between the lists and common and uncommon students in the lists are found.
 
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(11).png?raw=true)
 
