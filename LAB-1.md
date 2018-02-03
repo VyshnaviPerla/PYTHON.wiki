@@ -1,18 +1,18 @@
 # PYTHON ASSIGNMENT-1
- AUTHOR : LAKSHMI VYSHNAVI PERLA
- OBJECTIVE : To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
- FEATURES :
-1. Password Validation
-2. Sentence with words and functions
-3. Triplet sum to zero
-4. Printing common and uncommon lists
- CONFIGURATION : 1. Version: Python 3.6.4 2. Software: PYCHARM Software
- INPUT/OUTPUT SCREENSHOTS:
-1. For the web application password validation we have different requirements to get a valid password:
-- Password range should be between 6-16 characters
-- Password should contain a numeric value
-- Password should contain special characters
-- Password should contain a lower and uppercase characters
+##  AUTHOR : ### LAKSHMI VYSHNAVI PERLA
+##  OBJECTIVE : ### To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
+##  FEATURES :
+### 1. Password Validation
+### 2. Sentence with words and functions
+### 3. Triplet sum to zero
+### 4. Printing common and uncommon lists
+##  CONFIGURATION : ### 1. Version: Python 3.6.4 2. Software: PYCHARM Software
+##  INPUT/OUTPUT SCREENSHOTS:
+### 1. For the web application password validation we have different requirements to get a valid password:
+### - Password range should be between 6-16 characters
+### - Password should contain a numeric value
+### - Password should contain special characters
+### - Password should contain a lower and uppercase characters
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(23).png?raw=true)
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(18).png?raw=true)
 2. Print sentence with different functions applied on it:
