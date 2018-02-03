@@ -26,10 +26,19 @@ To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LIS
 - Reversal of the sentence
 
 ## 3. Triplets which give sum of zero:
+
+Here in this program an array of digits is given for which different triplets are created and their sum equals to zero.
+If the condition is not accepted the triplet condition is failed.
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(16).png?raw=true)
 
 ## 4. List of students :
+
+- List of students in python class.
+- List of students in web class. 
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(19).png?raw=true)
+
 - Students attending both the classes
 - Students who are not common in both the classes
 
