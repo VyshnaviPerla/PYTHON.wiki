@@ -15,19 +15,24 @@
 ### - Password should contain a lower and uppercase characters
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(23).png?raw=true)
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(18).png?raw=true)
-2. Print sentence with different functions applied on it:
+## 2. Print sentence with different functions applied on it:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(17).png?raw=true)
 - Middle words of the sentence
 - Longest word of the sentence
 - Reversal of the sentence
-3. Triplets which give sum of zero:
+
+## 3. Triplets which give sum of zero:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(16).png?raw=true)
-4. List of students :
+
+## 4. List of students :
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(19).png?raw=true)
 - Students attending both the classes
 - Students who are not common in both the classes
- IMPLEMENTATION WITH CODE SNIPPET:
-1. PASSWORD VALIDATION:-
+
+##  IMPLEMENTATION WITH CODE SNIPPET:
+
+## 1. PASSWORD VALIDATION:-
+
 User gives a desired password and it should meet the requirements to make it valid.
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(13).png?raw=true)
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(14).png?raw=true)
@@ -37,22 +42,32 @@ function.
 -Password should a numeric value using isdigit() function.
 -Password should contain special characters like $,@,!,*.
 -Password should contain a lower and uppercase characters.
-2.PRINTING OF SENTENCE WITH FUNCTIONS:
+
+## 2.PRINTING OF SENTENCE WITH FUNCTIONS:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(12).png?raw=true)
-3.TRIPLET WITH SUM TO ZERO:
+
+## 3.TRIPLET WITH SUM TO ZERO:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(10).png?raw=true)
-4.LISTS:
+
+## 4.LISTS:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(11).png?raw=true)
- DEPLOYMENT:
-1.PASSWORD VALIDATION:
+
+##  DEPLOYMENT:
+
+## 1.PASSWORD VALIDATION:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(5).png)
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(6).png)
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(7).png)
-2.SENTENCE OF WORDS WITH FUNCTION:
+
+## 2.SENTENCE OF WORDS WITH FUNCTION:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(3).png)
-3.TRIPLET WITH SUM OF ZERO:
+
+## 3.TRIPLET WITH SUM OF ZERO:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(1).png?raw=true)
-4.LISTS:
+
+## 4.LISTS:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(2).png)
- LIMITATIONS: FLOAT VALUES ARE NOT TAKEN IN TRIPLET WITH SUM OF ZERO PROGRAM.
- REFERENCES: STACK OVERFLOW,GEEKFORGEEKS.
+
+##  LIMITATIONS: FLOAT VALUES ARE NOT TAKEN IN TRIPLET WITH SUM OF ZERO PROGRAM.
+
+##  REFERENCES: STACK OVERFLOW,GEEKFORGEEKS.
