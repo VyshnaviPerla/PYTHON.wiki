@@ -6,7 +6,8 @@
 ### 2. Sentence with words and functions
 ### 3. Triplet sum to zero
 ### 4. Printing common and uncommon lists
-##  CONFIGURATION :  1. Version: Python 3.6.4 2. Software: PYCHARM Software
+##  CONFIGURATION : 
+ 1. Version: Python 3.6.4 2. Software: PYCHARM Software
 ##  INPUT/OUTPUT SCREENSHOTS:
 ### 1. For the web application password validation we have different requirements to get a valid password:
  - Password range should be between 6-16 characters
