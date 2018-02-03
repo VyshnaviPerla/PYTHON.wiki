@@ -1,15 +1,15 @@
 # PYTHON ASSIGNMENT-1
-##  AUTHOR : LAKSHMI VYSHNAVI PERLA
-##  OBJECTIVE : To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
-##  FEATURES :
+##  AUTHOR : LAKSHMI VYSHNAVI PERLA
+##  OBJECTIVE : To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
+##  FEATURES :
  1. Password Validation
  2. Sentence with words and functions
  3. Triplet sum to zero
  4. Printing common and uncommon lists
-##  CONFIGURATION : 
+##  CONFIGURATION : 
  1. Version: Python 3.6.4 
  2. Software: PYCHARM Software
-##  INPUT/OUTPUT SCREENSHOTS:
+##  INPUT/OUTPUT SCREENSHOTS:
 ### 1. For the web application password validation we have different requirements to get a valid password:
  - Password range should be between 6-16 characters
  - Password should contain a numeric value
@@ -31,7 +31,7 @@
 - Students attending both the classes
 - Students who are not common in both the classes
 
-##  IMPLEMENTATION WITH CODE SNIPPET:
+##  IMPLEMENTATION WITH CODE SNIPPET:
 
 ## 1. PASSWORD VALIDATION:-
 
@@ -54,7 +54,7 @@ function.
 ## 4.LISTS:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(11).png?raw=true)
 
-##  DEPLOYMENT:
+##  DEPLOYMENT:
 
 ## 1.PASSWORD VALIDATION:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(5).png)
@@ -70,6 +70,6 @@ function.
 ## 4.LISTS:
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(2).png)
 
-##  LIMITATIONS: FLOAT VALUES ARE NOT TAKEN IN TRIPLET WITH SUM OF ZERO PROGRAM.
+##  LIMITATIONS: FLOAT VALUES ARE NOT TAKEN IN TRIPLET WITH SUM OF ZERO PROGRAM.
 
-##  REFERENCES: STACK OVERFLOW,GEEKFORGEEKS.
+##  REFERENCES: STACK OVERFLOW,GEEKFORGEEKS.
