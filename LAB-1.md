@@ -17,10 +17,15 @@ To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LIS
  - Password should contain a numeric value
  - Password should contain special characters
  - Password should contain a lower and uppercase characters
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(23).png?raw=true)
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(18).png?raw=true)
+
 ## 2. Print sentence with different functions applied on it:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(17).png?raw=true)
+
 - Middle words of the sentence
 - Longest word of the sentence
 - Reversal of the sentence
@@ -47,38 +52,54 @@ If the condition is not accepted the triplet condition is failed.
 ## 1. PASSWORD VALIDATION:-
 
 User gives a desired password and it should meet the requirements to make it valid.
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(13).png?raw=true)
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(14).png?raw=true)
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(15).png?raw=true)
+
 -Password range is checked with conditional statements applied to the len()
 function.
+
 -Password should a numeric value using isdigit() function.
+
 -Password should contain special characters like $,@,!,*.
+
 -Password should contain a lower and uppercase characters.
 
 ## 2.PRINTING OF SENTENCE WITH FUNCTIONS:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(12).png?raw=true)
 
 ## 3.TRIPLET WITH SUM TO ZERO:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(10).png?raw=true)
 
 ## 4.LISTS:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(11).png?raw=true)
 
 ##  DEPLOYMENT:
 
 ## 1.PASSWORD VALIDATION:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(5).png)
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(6).png)
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(7).png)
 
 ## 2.SENTENCE OF WORDS WITH FUNCTION:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(3).png)
 
 ## 3.TRIPLET WITH SUM OF ZERO:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(1).png?raw=true)
 
 ## 4.LISTS:
+
 ![](https://github.com/VyshnaviPerla/PYTHON/blob/master/LAB%201/DOCUMENTATION/Screenshot%20(2).png)
 
 ##  LIMITATIONS: FLOAT VALUES ARE NOT TAKEN IN TRIPLET WITH SUM OF ZERO PROGRAM.
