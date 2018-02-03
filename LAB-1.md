@@ -1,6 +1,7 @@
 # PYTHON ASSIGNMENT-1
 ##  AUTHOR : LAKSHMI VYSHNAVI PERLA
-##  OBJECTIVE : To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
+##  OBJECTIVE : 
+To learn about the basic python topics like CONDITIONAL STATEMENTS , LOOPS , LISTS.
 ##  FEATURES :
  1. Password Validation
  2. Sentence with words and functions
